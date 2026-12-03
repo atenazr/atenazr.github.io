@@ -1,5 +1,5 @@
 export const personalData={
-    'about':'I am a graduate student in software engineering. My research background mainly focuses on <strong> deep learning, computer vision, and image analysis.</strong> Through my academic and professional experience, I have designed AI-driven solutions while balancing technical performance and real-world usability.'
+    'about':'I hold an MSc in software engineering. My research background mainly focuses on <strong> deep learning, computer vision, and image analysis.</strong> Through my academic and professional experience, I have designed AI-driven solutions while balancing technical performance and real-world usability.'
     +'\n'+
-    ' I am especially interested in <strong>trustworthy AI and medical AI</strong>, where models are not only <strong>accurate but also reliable, understandable, and beneficial for users and clinicians</strong>. I am currently seeking opportunities to contribute to research groups working on medical image analysis, multimodal learning, and intelligent systems, with a focus on explainability, interpretability, and privacy-preserving methods.'
+    ' I am especially interested in <strong>trustworthy AI</strong>, where models are not only <strong>accurate but also reliable, understandable, and beneficial for users</strong>. I am currently seeking opportunities to contribute to research groups working on image analysis and multimodal learning, with a focus on applications such as healthcare.'
 }
